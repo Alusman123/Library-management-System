@@ -1,11 +1,25 @@
-public class App {
-    public static void main(String[] args) throws Exception {
-        System.out.println("Hello, World!");
+import java.util.Scanner;
 
-         // * Hello good day po student sorry for being a burden as a teacher i really
-        // want all of you to be good if not good knowledgable in programming so i decided
-        // to make this to challange you to be better, im very much sorry for this i hope one day 
-        // you all understand that im doing this to prepare you for the future <3   *//
+public class App {
+
+    public static void main(String[] args) {
+    Scanner sc = new Scanner(System.in);
+
+
+    System.out.println("=== LIBRARY MANAGEMENT SYSTEM ===" );
+    System.out.println("1. Library (borrow a book)");
+    System.out.println("2. View borrowed books");
+    System.out.println("Choose: ");
+    int choice = sc.nextInt();
+
+        if (choice == 1) {
+        System.out.println("You chose to borrow a book.");
         
+        } else if (choice == 2) {
+        System.out.println("You chose to view borrowed books.");
+
+        } else {
+        System.out.println("Invalid choice. Please try again.");
+        }
     }
 }

@@ -6,5 +6,7 @@ public class Book {
         this.author = author;
         this.genre = genre;
         this.description = description;
+
+        // Temporarily draft file
     }
 }

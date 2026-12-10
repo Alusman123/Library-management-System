@@ -3,7 +3,10 @@ public class NonFiction extends Book {
         super(title, author, description);
     }
     @Override
-    public String getGenre() { return "Non-Fiction"; }
+    public String getGenre() { 
+        return "Non-Fiction"; 
+    }
     @Override
-    public int getLoanDays() { return 10; }
+    public int getLoanDays() { 
+        return 10; }
 } 
